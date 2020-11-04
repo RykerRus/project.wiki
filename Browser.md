@@ -10,10 +10,10 @@ other_selen/browser/browser.py
 > jquery  
 
 Методы:
-> __str__  
-> __init__  
-> __enter__  
-> __exit__  
+> ___str___  
+> ___init___ 
+> ___enter___  
+> ___exit___  
 > check_running  
 > setup_browser  
 > element  
