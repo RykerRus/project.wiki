@@ -9,11 +9,7 @@ other_selen/browser/browser.py
 > handless  
 > jquery  
 
-Методы:
-> ___str___  
-> ___init___ 
-> ___enter___  
-> ___exit___  
+Методы:  
 > check_running  
 > setup_browser  
 > element  
