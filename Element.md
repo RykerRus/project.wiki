@@ -1,4 +1,4 @@
-other_selen/element/element.py
+[other_selen/element/element.py](https://github.com/RykerRus/project/blob/master/other_selen/element/element.py)
 
 `class Element:`
 
