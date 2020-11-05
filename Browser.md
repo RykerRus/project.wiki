@@ -1,4 +1,4 @@
-other_selen/browser/browser.py
+[other_selen/browser/browser.py](https://github.com/RykerRus/project/blob/master/other_selen/browser/browser.py)
 
 `class Browser(Session):`
 
