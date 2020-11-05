@@ -6,7 +6,7 @@
 > browser  
 > parent  
 > locator  
-> bt  
+> by  
 > index  
 > wait  
 > scroll  
